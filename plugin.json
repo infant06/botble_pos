@@ -1,0 +1,11 @@
+{
+    "id": "adrient/pos",
+    "name": "Adrient POS",
+    "namespace": "Adrient\\Pos\\",
+    "provider": "Adrient\\Pos\\Providers\\PosServiceProvider",
+    "author": "Adrient Private Limited",
+    "url": "https://adrient.com",
+    "version": "1.0.0",
+    "description": "Point of Sale system for walk-in customers with barcode scanning, cart management, and checkout.",
+    "minimum_core_version": "7.3.0"
+}
